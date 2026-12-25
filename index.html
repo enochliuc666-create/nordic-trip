@@ -1,0 +1,171 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>北歐教會歷史巡禮 2027</title>
+<meta name="claude:search" content="瑞典、芬蘭 12 天教會歷史巡禮手機行程冊。每天一頁，背景是當天城市的剪影，有大字體、地圖按鈕、打勾功能、住宿與聚會總覽、時差與簡單用語。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@700&display=swap">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);--bg:#edf2f6;--card:#fff;--ink:#112338;--sub:#53677a;--acc:#1a5a94;--gold:#e8b53c;--line:#d3dde6;--fs:19px;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1623;--card:#142536;--ink:#eef4f9;--sub:#a8bacb;--acc:#8ec6f5;--line:#2b4156;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1623;--card:#142536;--ink:#eef4f9;--sub:#a8bacb;--acc:#8ec6f5;--line:#2b4156;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:70px}body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs)/1.55 "Noto Sans TC",system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding-bottom:40px}
+button,a.b{font:inherit;border:2px solid var(--acc);background:var(--card);color:var(--acc);border-radius:10px;padding:6px 12px;text-decoration:none;cursor:pointer}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:8px;overflow-x:auto;padding:10px 12px;border-bottom:1px solid var(--line)}
+nav button{flex:none;min-width:48px;padding:6px 10px;font-weight:700}nav button.on{background:var(--acc);color:var(--bg)}nav button.t{border-color:var(--gold)}
+.hero{position:relative;color:#fff;overflow:hidden}
+.hero svg{position:absolute;left:0;bottom:0;width:100%;height:auto;aspect-ratio:400/124;z-index:1}
+.hero div{position:relative;z-index:2;padding:20px 18px calc(min(100vw,640px)*.31 + 14px);text-shadow:0 1px 6px #0008}
+.hero small{font-size:.85em}.hero h1{font:700 1.55em/1.3 "Noto Serif TC",serif;margin:2px 0 8px}
+.hero p{margin:0;background:#0b1623b3;display:inline-block;padding:4px 10px;border-radius:8px;font-size:.92em}
+.sec{padding:12px}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:3.4em 1fr auto;gap:4px 10px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+li .tm{font-weight:700;color:var(--acc)}li .nm{font-weight:700}li .ds{color:var(--sub);font-size:.88em;grid-column:2}
+li.mv{background:none;border:0;border-left:3px dashed var(--acc);border-radius:0;padding:2px 12px;margin:0 0 8px 14px}li.mv .nm{font-weight:400;color:var(--sub)}
+li.dn{opacity:.5}li.dn .nm{text-decoration:line-through}
+li .k{width:38px;height:38px;border-radius:50%;padding:0;font-size:1em;grid-row:1/3;grid-column:3}
+li.mv .k{display:none}
+li a.b{justify-self:start;margin-top:8px;padding:6px 14px}
+.hp{margin:10px 0 18px}.hp a{display:inline-block;margin-top:8px}
+.box{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:12px;padding:12px 14px;margin:6px 0 12px}
+.box h2{font-size:1em;margin:0 0 4px}.box p{margin:2px 0}
+.cl{display:flex;gap:8px;text-align:center}.cl div{flex:1;background:var(--bg);border-radius:10px;padding:8px 2px}.cl b{display:block;font-size:1.3em}
+.ft{display:flex;gap:8px;justify-content:center;align-items:center;padding:10px;color:var(--sub)}
+</style></head><body><main>
+<div class="ft">字體<button data-f="18px">標準</button><button data-f="22px">大</button><button data-f="27px">特大</button></div>
+<nav id="nav"></nav><div id="v"></div></main>
+<script>
+const K='#0b1d31',P=(a,c)=>a.map((x,i)=>c[i%c.length]);
+const sc={
+plane:`<g fill="#fff" opacity=".35"><ellipse cx="80" cy="90" rx="70" ry="14"/><ellipse cx="330" cy="70" rx="60" ry="12"/></g><g fill="#fff"><ellipse cx="220" cy="40" rx="40" ry="6"/><path d="M200 40l-30-22h12l30 22zM245 36l18-14h8l-12 16z"/></g>`,
+dome:`<g fill="${K}"><rect x="100" y="76" width="200" height="50"/><rect x="160" y="52" width="80" height="26"/><path d="M160 52a40 40 0 0 1 80 0z"/><rect x="199" y="2" width="2" height="12"/><path d="M110 76a14 14 0 0 1 28 0zM262 76a14 14 0 0 1 28 0z"/></g><g fill="#e8b53c">${[120,150,180,210,240,270].map(x=>`<rect x="${x}" y="92" width="6" height="12"/>`).join('')}</g>`,
+houses:[...Array(10)].map((_,i)=>{const h=45+i*17%28,x=i*40,c=['#f2b8a2','#f6d98b','#a8d5c2','#9fc3e8','#e8a6b8'][i%5];return`<rect x="${x}" y="${120-h}" width="38" height="${h}" fill="${c}"/><polygon points="${x-2},${120-h} ${x+19},${100-h} ${x+40},${120-h}" fill="${K}"/>`}).join(''),
+aurora:[...Array(14)].map((_,i)=>{const h=40+i*13%35,x=i*30-10;return`<polygon points="${x},124 ${x+16},${124-h} ${x+32},124" fill="${K}"/><polygon points="${x+6},${124-h*.6} ${x+16},${124-h} ${x+26},${124-h*.6}" fill="#fff" opacity=".8"/>`}).join('')+`<rect y="112" width="400" height="12" fill="#e6f0f8"/>`,
+ship:`<g fill="#fff" opacity=".85"><polygon points="0,110 30,92 60,110"/><polygon points="330,110 365,88 400,110"/></g><g fill="${K}"><path d="M60 92h280l-30 22H90z"/><rect x="110" y="70" width="180" height="22"/><rect x="150" y="52" width="100" height="18"/><rect x="210" y="36" width="16" height="16"/></g><rect y="112" width="400" height="12" fill="#2d6a96"/>`,
+castle:`<g fill="${K}"><rect x="110" y="64" width="180" height="60"/><rect x="176" y="40" width="48" height="26"/><polygon points="172,40 200,14 228,40"/>${[100,270].map(x=>`<rect x="${x}" y="34" width="30" height="90"/><polygon points="${x-3},34 ${x+15},2 ${x+33},34"/>`).join('')}</g><g fill="#e8b53c">${[130,160,236,262].map(x=>`<rect x="${x}" y="82" width="6" height="10"/>`).join('')}</g>`,
+spire:`<g fill="${K}"><rect x="120" y="86" width="160" height="38"/>${[120,252].map(x=>`<rect x="${x}" y="40" width="28" height="84"/><polygon points="${x-2},40 ${x+14},0 ${x+30},40"/>`).join('')}<rect x="190" y="60" width="20" height="30"/><polygon points="188,60 200,26 212,60"/></g>`,
+old:[...Array(8)].map((_,i)=>{const h=62+i*23%32,x=i*50-8,c=['#8a4b2e','#a67a2c','#7a3a35','#b08a5a'][i%4];return`<g fill="${c}"><rect x="${x}" y="${120-h}" width="46" height="${h}"/><rect x="${x+7}" y="${112-h}" width="32" height="8"/><rect x="${x+15}" y="${105-h}" width="16" height="7"/></g>`}).join('')};
+const D=[
+["1/21 四","台北 → 香港 → 伊斯坦堡","Taipei","plane","#10213f,#5a4a7f","晚上出發，連搭兩段飛機，今晚睡在飛機上",
+`18:00|>桃園機場 T1 → 香港|華航 CI 923
+20:10|>抵達香港，轉機|轉機約 3 小時
+23:15|>香港 → 伊斯坦堡|土航 TK 71，隔天 06:10 到`,"飛機上","機上"],
+["1/22 五","抵達赫爾辛基","Helsinki","dome","#13294a,#4f7fb0","下午逛改教景點，傍晚參加小排聚集",
+`06:10|>抵達伊斯坦堡，轉機|
+08:20|>伊斯坦堡 → 赫爾辛基|土航 TK 1761，11:00 到
+13:02|>機場火車進市區|13:31 到中央車站，走 8 分鐘到飯店放行李
+14:15|赫爾辛基主教座堂|白色大教堂，內有路德與阿格里科拉像
+15:00|芬蘭國家圖書館|看第一本芬蘭語課本和芬蘭語新約
+16:00|回飯店入住休息|可洗芬蘭浴
+17:10|>出發去小排聚集|搭電車 9 號，約 15 分鐘
+18:00|赫爾辛基召會小排|18:00 愛筵，19:00～21:00 聚會|Välimerenkatu 3 b, Helsinki`,"Marski by Scandic（赫爾辛基）","午餐機上；晚餐愛筵"],
+["1/23 六","勞馬古城與圖爾庫","Turku","houses","#2f5f93,#c8a9c4","今天最早起，07:25 出發，路上巴士和火車都要準時",
+`07:25|>飯店走到 Kamppi 巴士站|步行 9 分鐘
+07:45|>巴士去勞馬|OnniBus，11:20 到
+11:32|勞馬古城（世界遺產）|舊市政廳與市集廣場|Old Rauma
+11:43|船東之家博物館|19 世紀船東豪宅|Shipowner's Home Marela, Rauma
+12:08|基圖克蘭窄巷|芬蘭最窄的街，寬 2.13 公尺
+12:33|聖十字教堂|1538 年由修道院改為路德宗，壁畫保存至今
+13:05|>巴士去圖爾庫|14:30 到
+15:06|圖爾庫城堡|15:30 後點燈
+16:54|Aboa Vetus 博物館|走在地底的中世紀街區|Aboa Vetus Ars Nova
+18:01|圖爾庫主教座堂|阿格里科拉主教安息處|Turku Cathedral
+19:40|>火車回赫爾辛基|Kupittaa 站上車，21:40 到，走 8 分鐘回飯店`,"Marski by Scandic（赫爾辛基）","早餐飯店；午晚餐自理"],
+["1/24 日","主日聚集，夜車往北極圈","Helsinki","dome","#1a2a52,#d08a5a","白天聚集與逛景點，晚上搭夜車，行李要先拿好",
+`09:50|>出發去聚集|走 6 分鐘到地鐵站，搭 M1 約 28 分鐘
+11:00|主日聚集（利普萊瓦圖書館 3 樓）|11:00～14:30，含愛筵午餐|Lippulaiva Library, Espoonlahdenkatu 8, Espoo
+15:26|赫爾辛基冬季花園|免費入場的玻璃溫室
+16:26|岩石教堂|在大岩石中鑿出來的教堂|Temppeliaukio Church
+17:15|Amos Rex 美術館|地下美術館，屋頂圓頂可拍照
+17:35|Kamppi 購物中心|晚餐；超市買兩天的食物
+19:25|>回飯店領行李|走地下通道，19:45 到中央車站
+20:24|>聖誕老人夜行列車|睡上層雙人臥鋪，明早 07:52 到凱米`,"夜行列車臥鋪","午餐愛筵；晚餐自理"],
+["1/25 一","聖誕老人村與極光","Rovaniemi","aurora","#050d24,#0d5f58","晚上有極光之旅，請穿最厚的衣服",
+`07:52|>抵達凱米|走 10 分鐘到飯店寄行李
+09:31|>火車去羅瓦涅米|10:58 到
+11:48|聖誕老人村|跨北極圈線、VR 雪橇、寄明信片|Santa Claus Village, Rovaniemi
+13:10|北極圈科學博物館|玻璃隧道、極光 3D 劇場|Arktikum
+15:35|>火車回凱米|博物館走 25 分鐘到羅瓦涅米車站，16:57 到凱米
+18:45|>飯店門口上接駁車|車子 19:00 出發
+19:00|追極光|22:00 回到飯店`,"Merihovi 飯店（凱米）","午晚餐自理"],
+["1/26 二","破冰船","Kemi","ship","#0d2a4a,#7fb3d5","下午破冰船，晚上再搭夜車回赫爾辛基",
+`10:00|凱米歷史博物館|看當地木業與漁業歷史
+11:15|飯店餐廳自助午餐|13.9 歐元|Hotel Merihovi Kemi
+12:30|>門口搭接駁車去碼頭|行李一起上車，車程約 1 小時
+14:00|北極探險號破冰船|穿浮力保暖衣漂在冰海，到 17:00
+18:20|>回到凱米車站|帶行李換夜車
+19:22|>夜行列車回赫爾辛基|明早 06:27 到`,"夜行列車臥鋪","早餐飯店；午餐飯店餐廳；晚餐自理"],
+["1/27 三","芬蘭堡，搭郵輪去瑞典","Helsinki","ship","#14335c,#e0a56a","早到赫爾辛基，下午 15:45 前要上郵輪",
+`06:27|>抵達赫爾辛基|行李放中央車站地下一樓置物櫃（XL 9.90 歐元／12 小時）
+07:40|>集市廣場搭渡輪|15 分鐘到芬蘭堡|Kauppatori Helsinki
+08:00|芬蘭堡（世界遺產）|海上要塞，沿藍色路線走|Suomenlinna
+10:37|芬蘭堡博物館|歷史電影有中文配音
+12:20|>渡輪回市區|
+12:45|赫爾辛基老市場|午餐，可吃鮭魚湯|Vanha Kauppahalli Helsinki
+14:30|>領行李，去奧林匹亞碼頭|電車 2 號
+15:45|>登上詩麗雅郵輪|15:45 前要刷房卡上船|Olympia Terminal Helsinki`,"詩麗雅交響曲號郵輪","早餐飯店；午餐老市場；晚餐郵輪海鮮自助餐"],
+["1/28 四","韋斯特羅斯與厄勒布魯","Västerås","castle","#1a3350,#9a7c63","瑞典宗教改革的起點，兩個城市當天來回",
+`10:00|>郵輪抵達斯德哥爾摩|入境後搭巴士，10:30 到 Cityterminalen
+10:50|>到飯店寄行李|飯店在巴士站旁，走 3 分鐘
+12:15|>火車去韋斯特羅斯|55 分鐘
+13:20|韋斯特羅斯城堡|1527 年議會召開處，英語導覽|Västerås slott
+14:20|韋斯特羅斯主教座堂|埃里克十四世的石棺|Västerås domkyrka
+15:11|>火車去厄勒布魯|51 分鐘
+16:15|聖尼古拉教堂|1529 年厄勒布魯會議舉行處|Nikolai kyrka Örebro
+17:10|厄勒布魯城堡|護城河中的紅磚城堡|Örebro slott
+18:15|奧勞斯·彼得里教堂|紀念瑞典改教之父|Olaus Petri kyrka Örebro
+19:57|>火車回斯德哥爾摩|21:44 到，走 5 分鐘回飯店`,"Hotel C（斯德哥爾摩）","早餐郵輪；午晚餐自理"],
+["1/29 五","烏普薩拉與老城","Stockholm","spire","#15294a,#8f7aa8","上午烏普薩拉，下午回斯德哥爾摩老城，晚上有冰吧",
+`08:12|>火車去烏普薩拉|37 分鐘
+09:15|烏普薩拉主教座堂|北歐最大教堂，瓦薩國王之墓|Uppsala domkyrka
+10:00|寶庫博物館|國王加冕信物與金器
+11:00|烏普薩拉城堡|地下瓦薩堡，英語導覽|Uppsala slott
+12:44|>火車回斯德哥爾摩|13:22 到，地鐵到老城站
+13:45|斯德哥爾摩大教堂|奧勞斯·彼得里安息處|Storkyrkan
+14:25|斯德哥爾摩王宮|地下皇家庫房|Stockholm Palace
+15:47|老城大廣場與沙茨宅邸|1520 年慘案現場|Stortorget Stockholm
+16:25|卡塔里娜教堂|當年火化遺體之處|Katarina kyrka
+18:00|絕對冰吧|在飯店內，-5°C，限 45 分鐘，借斗篷手套|Icebar Stockholm
+19:00|晚餐 Swede Hollow|19:00～20:30|Swede Hollow Stockholm`,"Hotel C（斯德哥爾摩）","早餐飯店；午餐自理"],
+["1/30 六","瓦斯泰納","Vadstena","castle","#12304f,#6f9ab8","今天轉車多：高鐵、火車、巴士，注意月台",
+`08:22|>高鐵 X2000 去林雪平|飯店 08:10 出發，10:01 到
+10:16|>火車到莫塔拉，再轉巴士|11:02 巴士，11:19 到瓦斯泰納
+11:32|聖博億修道院博物館|看修道院如何走向終結|Sancta Birgitta Klostermuseum
+12:37|瓦斯泰納修道院教堂|保存聖博億聖物箱|Vadstena Klosterkyrka
+13:25|瓦斯泰納城堡|1545 年瓦薩國王建造|Vadstena slott
+15:32|>巴士、火車回林雪平|16:44 到
+17:58|>高鐵回斯德哥爾摩|19:38 到，走 5 分鐘回飯店`,"Hotel C（斯德哥爾摩）","早餐飯店；午晚餐自理"],
+["1/31 日","主日聚集，搭機回程","Stockholm","old","#1a2c4c,#c98e5a","上午聚集，下午 14:30 前往機場",
+`08:30|主日聚集（Hotel C）|在飯店內
+09:55|>地鐵去 Kungsträdgården|飯店走 2 分鐘到地鐵站
+10:30|冬季導覽遊船|安甘提爾號，可能破冰航行|Strömkajen Stockholm
+11:55|諾貝爾獎博物館|歷屆得主私人物品|Nobel Prize Museum
+13:40|最窄巷子|最窄處僅 90 公分，36 級石階|Mårten Trotzigs gränd
+14:05|>回飯店領行李|
+14:42|>機場快線去阿蘭達機場|18 分鐘，到 T5 航廈|Arlanda Airport Terminal 5
+18:15|>土航 TK 1796 飛伊斯坦堡|23:55 到`,"飛機上","早餐飯店；午餐自理；晚餐機上"],
+["2/1 一","平安回台北","Taoyuan","plane","#0f2548,#e39a64","清晨轉機，傍晚抵達桃園",
+`01:55|>伊斯坦堡 → 台北|土航 TK 24
+17:40|>抵達桃園機場 T2|旅程結束，平安到家`,"—","機上"]];
+const H=[["Marski by Scandic，赫爾辛基","1/22、1/23 兩晚","Hotel Marski by Scandic Helsinki"],["Hotel Merihovi，凱米","1/25 一晚","Hotel Merihovi Kemi"],["Hotel C Stockholm，斯德哥爾摩","1/28～1/30 三晚","Hotel C Stockholm"]];
+const mp=q=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
+const $=s=>document.querySelector(s);let done={};try{done=JSON.parse(localStorage.getItem("dn")||"{}")}catch(e){}
+const sv=()=>{try{localStorage.setItem("dn",JSON.stringify(done))}catch(e){}};
+const now=new Date(),ti=now.getFullYear()==2027&&now.getMonth()<2?D.findIndex(d=>d[0].startsWith((now.getMonth()+1)+"/"+now.getDate()+" ")):-1;
+function nav(c){$("#nav").innerHTML=`<button class="${c<0?"on":""}" data-i="-1">總覽</button>`+D.map((d,i)=>`<button class="${i==c?"on":""} ${i==ti?"t":""}" data-i="${i}">${i==ti?"今天":d[0].split(" ")[0]}</button>`).join("")}
+function day(i){const[d,h,city,s,sky,hi,it,hot,meal]=D[i],[c1,c2]=sky.split(",");
+return`<div class="hero" style="background:linear-gradient(${c1},${c2})"><div><small>第 ${i+1} 天｜${d}</small><h1>${h}</h1><p>${hi}</p></div><svg viewBox="0 0 400 124" preserveAspectRatio="xMidYMax slice">${sc[s]}</svg></div><div class="sec"><ol>${it.split("\n").map((r,j)=>{let[t,n,x,q]=r.split("|");const m=n[0]==">";if(m)n=n.slice(1);const k=i+"-"+j;return`<li class="${m?"mv":""} ${done[k]?"dn":""}" data-k="${k}"><span class="tm">${t}</span><span class="nm">${n}</span>${m?"":`<button class="k" aria-label="打勾">✓</button>`}${x?`<span class="ds">${x}</span>`:""}${m?"":`<a class="b ds" target="_blank" rel="noopener" href="${mp(q||n+" "+city)}">看地圖</a>`}</li>`}).join("")}</ol>
+<div class="box"><h2>今晚住宿</h2><p>${hot}</p><h2>用餐</h2><p>${meal}</p></div>
+<div class="ft">${i?`<button data-i="${i-1}">‹ 前一天</button>`:""}${i<11?`<button data-i="${i+1}">後一天 ›</button>`:""}</div></div>`}
+function info(){return`<div class="hero" style="background:linear-gradient(#0b1d31,#3b6a9c)"><div><small>2027 年 1/21 ～ 2/1</small><h1>瑞典・芬蘭<br>教會歷史巡禮</h1><p>點上方日期看每天行程</p></div><svg viewBox="0 0 400 124" preserveAspectRatio="xMidYMax slice">${sc.dome}</svg></div><div class="sec">
+<div class="box"><h2>現在幾點（打電話回家用）</h2><div class="cl"><div>台灣<b id="c0"></b></div><div>芬蘭<b id="c1"></b></div><div>瑞典<b id="c2"></b></div></div><p>台灣比芬蘭快 6 小時，比瑞典快 7 小時。</p></div>
+<div class="box"><h2>住宿</h2>${H.map(h=>`<p class="hp"><b>${h[0]}</b><br>${h[1]}<br><a class="b" target="_blank" rel="noopener" href="${mp(h[2])}">地圖</a></p>`).join("")}<p>夜行列車：1/24、1/26；郵輪：1/27；飛機：1/21、1/31</p></div>
+<div class="box"><h2>聚會</h2><p>1/22（五）18:00 赫爾辛基小排<br>1/24（日）11:00 赫爾辛基主日聚集<br>1/31（日）08:30 斯德哥爾摩主日聚集</p></div>
+<div class="box"><h2>簡單用語（芬蘭語／瑞典語）</h2><p>你好：Hei／Hej<br>謝謝：Kiitos／Tack<br>對不起：Anteeksi／Förlåt<br>廁所在哪裡：Missä on vessa?／Var är toaletten?<br>可以說英語嗎：Puhutteko englantia?／Talar du engelska?</p></div></div>`}
+function clk(){[["Asia/Taipei"],["Europe/Helsinki"],["Europe/Stockholm"]].forEach((z,i)=>{const e=$("#c"+i);if(e)e.textContent=new Date().toLocaleTimeString("zh-TW",{timeZone:z[0],hour:"2-digit",minute:"2-digit",hour12:false})})}
+function go(i,s){i=+i;$("#v").innerHTML=i<0?info():day(i);nav(i);clk();if(!s)history.replaceState(null,"",i<0?"#info":"#d"+(i+1));window.scrollTo(0,0)}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(b)return go(b.dataset.i);const f=e.target.closest("[data-f]");if(f){document.documentElement.style.setProperty("--fs",f.dataset.f);try{localStorage.setItem("fs",f.dataset.f)}catch(x){}return}const k=e.target.closest(".k");if(k){const l=k.closest("li"),y=l.dataset.k;l.classList.toggle("dn");done[y]=l.classList.contains("dn")?1:0;sv()}});
+try{const f=localStorage.getItem("fs");if(f)document.documentElement.style.setProperty("--fs",f)}catch(e){}
+setInterval(clk,30000);
+const hm=/^#d(\d+)$/.exec(location.hash);go(hm&&hm[1]>0&&hm[1]<=12?hm[1]-1:location.hash=="#info"?-1:ti,1);
+</script></body></html>
